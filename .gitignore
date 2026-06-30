@@ -1,0 +1,24 @@
+# Arquivos compilados
+*.class
+
+# Pastas de compilação
+bin/
+build/
+target/
+out/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
